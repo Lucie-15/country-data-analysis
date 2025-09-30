@@ -1,0 +1,31 @@
+Country,Continent,Population_Millions,GDP_Billions,Literacy_Rate,Internet_Users_Percent,Life_Expectancy
+USA,North America,331,21175,99,91,78.8
+Canada,North America,38,2010,99,94,82.3
+Mexico,North America,128,1293,95,71,75.1
+Brazil,South America,213,1600,93,72,75.7
+Argentina,South America,45,520,99,80,76.3
+Colombia,South America,51,400,95,65,74.8
+Germany,Europe,83,4520,99,89,81.0
+France,Europe,67,3860,99,90,82.5
+UK,Europe,66,3270,99,95,81.2
+Italy,Europe,60,2970,99,88,83.4
+Russia,Europe,144,1770,99,81,72.6
+China,Asia,1441,17823,97,75,77.3
+India,Asia,1393,3171,74,43,70.8
+Japan,Asia,125,4937,99,94,84.5
+South Korea,Asia,52,1790,99,96,83.3
+Indonesia,Asia,273,1150,93,64,72.0
+Saudi Arabia,Asia,35,793,97,95,75.6
+Iran,Asia,85,611,85,70,74.2
+South Africa,Africa,60,419,95,68,64.1
+Nigeria,Africa,206,514,62,36,54.3
+Egypt,Africa,104,440,71,57,70.1
+Kenya,Africa,54,110,82,43,67.6
+Ghana,Africa,31,80,79,50,64.8
+Morocco,Africa,37,124,73,74,76.7
+Australia,Oceania,25,1610,99,96,83.2
+New Zealand,Oceania,5,250,99,96,82.4
+Fiji,Oceania,0.9,5,94,69,67.9
+Philippines,Asia,113,450,98,73,71.0
+Pakistan,Asia,225,340,58,35,67.0
+Vietnam,Asia,98,409,95,71,75.3
